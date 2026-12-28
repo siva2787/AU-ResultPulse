@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+dist/
+.next/
+out/
+build/
+*.tsbuildinfo
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Logs & runtime
+logs/
+*.log
+playwright-report/
+test-results/
+.playwright-auth/
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

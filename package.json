@@ -1,0 +1,28 @@
+{
+  "name": "resultpulse",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ResultPulse by StormForge Technologies — Automated Anna University Result Monitoring & Acquisition",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n web,api,worker -c yellow,cyan,green \"npm run dev --workspace=@resultpulse/web\" \"npm run dev --workspace=@resultpulse/api\" \"npm run dev --workspace=@resultpulse/worker\"",
+    "build": "npm run build --workspaces --if-present",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.50.0",
+    "concurrently": "^9.1.2",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.4"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
